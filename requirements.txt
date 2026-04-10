@@ -1,0 +1,4 @@
+g4f
+flask
+flask-cors
+pyinstaller
